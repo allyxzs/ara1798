@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="532" viewBox="0 0 960 532">
+<rect width="960" height="532" fill="#06121a"/>
+<text x="56" y="44" fill="#eaf7fb" font-family="sans-serif" font-size="24" font-weight="bold">ARA 1798 — League Table Calculator</text>
+<text x="56" y="72" fill="#9fc3d1" font-family="sans-serif" font-size="15">Liga Fictícia 2026 · 14 matches · 31 goals (2.21/match) · leader: Verde FC</text>
+<text x="56" y="142" fill="#facc15" font-family="sans-serif" font-size="16" font-weight="bold">1</text>
+<text x="90" y="142" fill="#eaf7fb" font-family="sans-serif" font-size="16">Verde FC</text>
+<rect x="330" y="124" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="124" width="470.0" height="20" rx="10" fill="#facc15" opacity="0.35"/>
+<rect x="330" y="124" width="341.8" height="20" rx="10" fill="#facc15"/>
+<text x="816" y="142" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">8 pts</text>
+<text x="892" y="142" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD +4 · WDWD</text>
+<text x="56" y="186" fill="#22d3ee" font-family="sans-serif" font-size="16" font-weight="bold">2</text>
+<text x="90" y="186" fill="#eaf7fb" font-family="sans-serif" font-size="16">Coral SC</text>
+<rect x="330" y="168" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="168" width="427.3" height="20" rx="10" fill="#22d3ee" opacity="0.35"/>
+<rect x="330" y="168" width="299.1" height="20" rx="10" fill="#22d3ee"/>
+<text x="816" y="186" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">7 pts</text>
+<text x="892" y="186" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD +2 · DWLW</text>
+<text x="56" y="230" fill="#22d3ee" font-family="sans-serif" font-size="16" font-weight="bold">3</text>
+<text x="90" y="230" fill="#eaf7fb" font-family="sans-serif" font-size="16">Violeta RC</text>
+<rect x="330" y="212" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="212" width="427.3" height="20" rx="10" fill="#22d3ee" opacity="0.35"/>
+<rect x="330" y="212" width="299.1" height="20" rx="10" fill="#22d3ee"/>
+<text x="816" y="230" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">7 pts</text>
+<text x="892" y="230" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD +2 · WWLD</text>
+<text x="56" y="274" fill="#64748b" font-family="sans-serif" font-size="16" font-weight="bold">4</text>
+<text x="90" y="274" fill="#eaf7fb" font-family="sans-serif" font-size="16">Azul EC</text>
+<rect x="330" y="256" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="256" width="427.3" height="20" rx="10" fill="#64748b" opacity="0.35"/>
+<rect x="330" y="256" width="299.1" height="20" rx="10" fill="#64748b"/>
+<text x="816" y="274" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">7 pts</text>
+<text x="892" y="274" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD +1 · WDWL</text>
+<text x="56" y="318" fill="#64748b" font-family="sans-serif" font-size="16" font-weight="bold">5</text>
+<text x="90" y="318" fill="#eaf7fb" font-family="sans-serif" font-size="16">Turquesa FC</text>
+<rect x="330" y="300" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="300" width="384.5" height="20" rx="10" fill="#64748b" opacity="0.35"/>
+<rect x="330" y="300" width="256.4" height="20" rx="10" fill="#64748b"/>
+<text x="816" y="318" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">6 pts</text>
+<text x="892" y="318" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD +0 · LWW</text>
+<text x="56" y="362" fill="#64748b" font-family="sans-serif" font-size="16" font-weight="bold">6</text>
+<text x="90" y="362" fill="#eaf7fb" font-family="sans-serif" font-size="16">Cinza UD</text>
+<rect x="330" y="344" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="344" width="213.6" height="20" rx="10" fill="#64748b" opacity="0.35"/>
+<rect x="330" y="344" width="85.5" height="20" rx="10" fill="#64748b"/>
+<text x="816" y="362" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">2 pts</text>
+<text x="892" y="362" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD -1 · DLD</text>
+<text x="56" y="406" fill="#f87171" font-family="sans-serif" font-size="16" font-weight="bold">7</text>
+<text x="90" y="406" fill="#eaf7fb" font-family="sans-serif" font-size="16">Âmbar AC</text>
+<rect x="330" y="388" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="388" width="170.9" height="20" rx="10" fill="#f87171" opacity="0.35"/>
+<rect x="330" y="388" width="42.7" height="20" rx="10" fill="#f87171"/>
+<text x="816" y="406" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">1 pts</text>
+<text x="892" y="406" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD -4 · LLD</text>
+<text x="56" y="450" fill="#f87171" font-family="sans-serif" font-size="16" font-weight="bold">8</text>
+<text x="90" y="450" fill="#eaf7fb" font-family="sans-serif" font-size="16">Rosa Atlético</text>
+<rect x="330" y="432" width="470" height="20" rx="10" fill="#122a38"/>
+<rect x="330" y="432" width="128.2" height="20" rx="10" fill="#f87171" opacity="0.35"/>
+<rect x="330" y="432" width="0.0" height="20" rx="10" fill="#f87171"/>
+<text x="816" y="450" fill="#eaf7fb" font-family="sans-serif" font-size="16" font-weight="bold">0 pts</text>
+<text x="892" y="450" fill="#9fc3d1" font-family="sans-serif" font-size="13">GD -4 · LLL</text>
+<text x="56" y="510" fill="#9fc3d1" font-family="sans-serif" font-size="13">solid = points banked · faded = still reachable · zones: title / continental / relegation</text>
+</svg>
