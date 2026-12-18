@@ -1,0 +1,124 @@
+{
+  "title": "Liga Fictícia 2026",
+  "teams": [
+    "Verde FC",
+    "Azul EC",
+    "Coral SC",
+    "Âmbar AC",
+    "Violeta RC",
+    "Cinza UD",
+    "Rosa Atlético",
+    "Turquesa FC"
+  ],
+  "points_win": 3,
+  "points_draw": 1,
+  "zones": {
+    "title": 1,
+    "continental": 2,
+    "relegation": 2
+  },
+  "matches": [
+    {
+      "home": "Verde FC",
+      "away": "Turquesa FC",
+      "home_goals": 3,
+      "away_goals": 0
+    },
+    {
+      "home": "Azul EC",
+      "away": "Rosa Atlético",
+      "home_goals": 2,
+      "away_goals": 1
+    },
+    {
+      "home": "Coral SC",
+      "away": "Cinza UD",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "home": "Âmbar AC",
+      "away": "Violeta RC",
+      "home_goals": 0,
+      "away_goals": 2
+    },
+    {
+      "home": "Verde FC",
+      "away": "Azul EC",
+      "home_goals": 2,
+      "away_goals": 2
+    },
+    {
+      "home": "Coral SC",
+      "away": "Âmbar AC",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "home": "Violeta RC",
+      "away": "Cinza UD",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "home": "Rosa Atlético",
+      "away": "Turquesa FC",
+      "home_goals": 0,
+      "away_goals": 1
+    },
+    {
+      "home": "Coral SC",
+      "away": "Verde FC",
+      "home_goals": 1,
+      "away_goals": 2
+    },
+    {
+      "home": "Azul EC",
+      "away": "Violeta RC",
+      "home_goals": 1,
+      "away_goals": 0
+    },
+    {
+      "home": "Âmbar AC",
+      "away": "Cinza UD",
+      "home_goals": 2,
+      "away_goals": 2
+    },
+    {
+      "home": "Turquesa FC",
+      "away": "Rosa Atlético",
+      "home_goals": 2,
+      "away_goals": 0
+    },
+    {
+      "home": "Verde FC",
+      "away": "Violeta RC",
+      "home_goals": 1,
+      "away_goals": 1
+    },
+    {
+      "home": "Azul EC",
+      "away": "Coral SC",
+      "home_goals": 0,
+      "away_goals": 1
+    }
+  ],
+  "remaining": [
+    {
+      "home": "Cinza UD",
+      "away": "Verde FC"
+    },
+    {
+      "home": "Rosa Atlético",
+      "away": "Âmbar AC"
+    },
+    {
+      "home": "Turquesa FC",
+      "away": "Azul EC"
+    },
+    {
+      "home": "Violeta RC",
+      "away": "Coral SC"
+    }
+  ]
+}
